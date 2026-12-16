@@ -1,7 +1,8 @@
 {
   "published": "2026-10-17",
-  "routes": 27,
-  "journalArticles": 16,
+  "latestArticlePublishedAt": "2026-12-16T00:07:37Z",
+  "routes": 28,
+  "journalArticles": 17,
   "cards": "1200x630 JPEG per route",
   "checkout": false,
   "email": "mailto draft only; receipt not independently verified"
