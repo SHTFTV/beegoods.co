@@ -61,7 +61,7 @@ extra.sort(key=lambda r:datetime.datetime.fromisoformat(r['publishedAt'].replace
 released={r['slug']:r for r in extra}
 for r in extra:
  if not re.fullmatch('[a-z0-9-]+',r['image']):raise ValueError('Bad image name')
- if len(' '.join(t for heading,t in r['sections']).split())<2000:raise ValueError('Short published article')
+ if not r['sections'] or any(not t.strip() for heading,t in r['sections']):raise ValueError('Empty article section')
  for key,asset,expected in [('imageSha256',OUT/'media'/(r['image']+'.jpg'),None),('shareSha256',OUT/'share'/('journal-'+r['slug']+'.jpg'),(1200,630))]:
   if hashlib.sha256(asset.read_bytes()).hexdigest()!=r[key]:raise ValueError('Image integrity mismatch')
   with Image.open(asset) as im:

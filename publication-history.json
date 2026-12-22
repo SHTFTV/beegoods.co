@@ -1,5 +1,47 @@
 [
   {
+    "slug": "linen-napkin-fold-test",
+    "title": "The napkin you see when the table is set",
+    "category": "Home goods",
+    "image": "linen-napkin-fold-test",
+    "description": "Use a paper square, a fork and your usual plate to check where a stitched motif will land on a folded linen napkin.",
+    "sections": [
+      [
+        "Try the fold before you order",
+        "A bee stitched in one corner of a linen square looks charming on a market stall. Fold the square the way you usually set the table and the bee vanishes.\n\nBefore ordering a set of handmade napkins, try a paper rehearsal. It is an easy way to tell a maker where you hope the decoration will land, especially when you are ordering from a photograph."
+      ],
+      [
+        "Start with one place setting",
+        "\nCut a paper square to the finished dimensions the maker gives you. Use the plate and cutlery you actually put out. If you are planning a gift, ask the recipient how they like to set a table, or choose a fold that leaves them several options.\n\nFor a 40 cm square folded in half twice, the visible face is a 20 cm square. Fold the same napkin in half and then into thirds along the long side and the face becomes roughly 13 by 20 cm. The bee has a much narrower stage.\n\nDraw a small circle on the paper where the motif appears in the product photograph. Fold the paper again. Is the circle facing up? Does the fork cover it? If the design has a top and bottom, add an arrow so you can tell whether it will be upright."
+      ],
+      [
+        "Send the maker two photographs",
+        "\nTake one picture of the paper flat with the intended corner marked. Take a second of it folded beside the plate. Write the finished size in the message. Ask whether the design is placed individually or cut from a repeating print.\n\nThat distinction matters if you want six matching place settings. With a repeating print, one napkin might show a complete bee and another a scattering of wings and flowers. You may like the variation. Ask to see an example of a few pieces together before deciding."
+      ],
+      [
+        "Leave room for the cloth",
+        "\nPaper tells you about the position of a design. It cannot tell you how a hem feels under a glass or how much space the cloth takes up inside a napkin ring. Ask whether the maker has a photograph of a finished piece in the fold you chose.\n\nKeep the reply with your order notes, including the maker’s care instructions. On the first evening you set the table, try one napkin before folding the rest. Sometimes the whole design needs only a quarter turn."
+      ]
+    ],
+    "shareSha256": "03bd7124b1866143d34456847de4132c812b46a68eaae7078fa0da4d71ddb7ad",
+    "state": "published",
+    "publishedAt": "2026-12-22T23:16:52Z",
+    "url": "https://beegoods.co/journal/linen-napkin-fold-test/",
+    "imageAlt": "A 40 cm square with a bee in the lower right corner folds to a 20 cm square or a rectangle about 13 cm wide and 20 cm tall.",
+    "imageCredit": "Original BeeGoods diagram of two sample folds. The bee marks the decorated corner.",
+    "imageSha256": "4bf2672a2a152eb1bd904e18e09a8632d52257f9c9764618de799452aa5466f5",
+    "sources": [
+      {
+        "title": "BeeGoods Journal, Useful textiles, quieter everyday moments",
+        "url": "https://beegoods.co/journal/linen-and-everyday-rituals/"
+      },
+      {
+        "title": "BeeGoods Journal, How to choose a handmade mug that fits your hand",
+        "url": "https://beegoods.co/journal/handmade-ceramic-mug-fit/"
+      }
+    ]
+  },
+  {
     "slug": "handmade-ceramic-mug-fit",
     "title": "How to choose a handmade mug that fits your hand",
     "category": "Home goods",
